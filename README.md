@@ -1,5 +1,7 @@
 # Server Toggle
 
+**在线演示**: [https://server-toggle.vercel.app/](https://server-toggle.vercel.app/) （默认账号：`admin` / `admin`）
+
 **Server Toggle** 是一个只做一件事的工具：**通过一个安全的 Webhook 或 Web UI 界面来启动或停止一台服务器**。
 
 它不管理集群，不处理伸缩，不监控指标。它只做这一件事，并力求做到最好。项目提供了完整的 Web 用户界面，让你可以通过浏览器轻松控制服务器，同时也支持通过 Webhook API 进行自动化集成。
@@ -48,8 +50,10 @@ ALIYUN_INSTANCE_ID=i-xxxxxxxxxxxxx
 # Webhook 安全令牌
 WEBHOOK_TOKEN=your_secure_token_here
 
-# 可选：控制面板访问密码
-UI_PASSWORD=optional_password
+# 登录认证配置
+# 注意：如果未设置 ADMIN_PASSWORD，默认账号密码为 admin / admin
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=your_password_here
 ```
 
 **使用演示模式（无需真实云服务器）**：
@@ -62,8 +66,10 @@ DEMO_INSTANCE_ID=demo-instance-001
 # Webhook 安全令牌
 WEBHOOK_TOKEN=your_secure_token_here
 
-# 可选：控制面板访问密码
-UI_PASSWORD=optional_password
+# 登录认证配置
+# 注意：如果未设置 ADMIN_PASSWORD，默认账号密码为 admin / admin
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=your_password_here
 ```
 
 ### 3. 运行服务
@@ -133,6 +139,8 @@ receivers:
 你可以在 Webhook 服务的逻辑中，根据告警标签 (`alertname`) 来决定执行 `start` 还是 `stop` 操作。
 
 ## 🖥️ Web 用户界面
+
+**在线体验**: 访问 [https://server-toggle.vercel.app/](https://server-toggle.vercel.app/) 体验完整功能（默认账号：`admin` / `admin`）
 
 Server Toggle 提供了完整的 Web UI 界面，访问服务根路径 (如 `http://localhost:3000`) 即可使用。
 
