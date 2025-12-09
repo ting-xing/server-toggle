@@ -32,7 +32,7 @@ let cloudProviderInstance: ICloudProvider | null = null;
 
 export function getCloudProvider(): ICloudProvider {
   if (!cloudProviderInstance) {
-    const provider = process.env.CLOUD_PROVIDER?.toLowerCase();
+    const provider = process.env.CLOUD_PROVIDER?.toLowerCase() || 'demo';
 
     if (!provider) {
       throw new Error('CLOUD_PROVIDER environment variable is required');

@@ -9,7 +9,7 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const provider = process.env.CLOUD_PROVIDER || "aliyun";
+    const provider = process.env.CLOUD_PROVIDER || "demo";
     const region =
       process.env.ALIYUN_REGION ||
       process.env.TENCENTCLOUD_REGION ||
