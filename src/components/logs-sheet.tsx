@@ -90,7 +90,7 @@ export function LogsSheet({ open, onOpenChange }: LogsSheetProps) {
         side={isMobile ? "bottom" : "right"}
         className={cn(
           "flex flex-col overflow-hidden p-0",
-          isMobile && "h-[90vh]"
+          isMobile && "h-[90dvh]"
         )}
       >
         <SheetHeader className="shrink-0 px-4 pt-4 pb-2 border-b">

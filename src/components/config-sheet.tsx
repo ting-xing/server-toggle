@@ -47,7 +47,7 @@ export function ConfigSheet({ open, onOpenChange }: ConfigSheetProps) {
     <Sheet open={open} onOpenChange={onOpenChange}>
       <SheetContent 
         side={isMobile ? "bottom" : "right"}
-        className={cn(isMobile && "h-[90vh]")}
+        className={cn(isMobile && "h-[90dvh]")}
       >
         <SheetHeader className="border-b">
           <SheetTitle>配置信息</SheetTitle>
