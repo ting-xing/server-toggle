@@ -20,7 +20,7 @@ export interface LogEntry {
 // 日志文件路径 - 在 Vercel 中使用 /tmp 目录（唯一可写目录）
 const LOGS_DIR = process.env.VERCEL ? '/tmp' : path.join(process.cwd(), 'data');
 const LOGS_FILE = path.join(LOGS_DIR, 'logs.json');
-const MAX_LOGS = 10000; // 最多保存 10000 条日志
+const MAX_LOGS = Number(process.env.NEXT_PUBLIC_MAX_LOGS) ?? 10000; // 最多保存 10000 条日志
 
 /**
  * 确保日志文件和目录存在

@@ -24,6 +24,7 @@ import {
 import { useRouter } from "next/navigation"
 import { useState } from "react"
 import { toast } from "sonner"
+import { RecentTrendChart } from "@/components/recent-trend-chart"
 
 interface StatusResponse extends InstanceDetails {
   provider: string
@@ -252,6 +253,9 @@ export function MainContent() {
           </div>
         </div>
       </main>
+
+      {/* 右下角近期调用趋势小图 */}
+      <RecentTrendChart />
 
       {/* 功能弹框 */}
       <StatusSheet
